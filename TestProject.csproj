@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>TestProject</RootNamespace>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Ссылка на проект с библиотекой: TestProject собирается после LibraryLib -->
+    <ProjectReference Include="..\LibraryLib\LibraryLib.csproj" />
+  </ItemGroup>
+
+</Project>
